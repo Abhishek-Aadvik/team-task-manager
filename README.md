@@ -1,7 +1,7 @@
  Team Task Manager
 
 🔗 Live Demo:
-👉 https://github.com/Abhishek-Aadvik/team-task-manager
+👉 https://abhishek-aadvik.github.io/team-task-manager/
 
 
 📌 Overview
@@ -74,7 +74,7 @@ https://github.com/Abhishek-Aadvik/team-task-manager
 🌐 Deployment
 
 The project is deployed using GitHub Pages:
-👉 https://github.com/Abhishek-Aadvik/team-task-manager
+👉 https://abhishek-aadvik.github.io/team-task-manager/
 
  📈 Future Enhancements
 
