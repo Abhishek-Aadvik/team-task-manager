@@ -1,7 +1,7 @@
  Team Task Manager
 
 🔗 Live Demo:
-👉 https://ruchiyadav0070.github.io/Ruchiy/
+👉 https://github.com/Abhishek-Aadvik/team-task-manager
 
 
 📌 Overview
@@ -56,7 +56,7 @@ Frontend
 
  1️⃣ Clone the Repository
 
- https://github.com/ruchiyadav0070/Ruchiy
+https://github.com/Abhishek-Aadvik/team-task-manager
  2️⃣ Open Project
 
 * Open folder in VS Code
@@ -74,7 +74,7 @@ Frontend
 🌐 Deployment
 
 The project is deployed using GitHub Pages:
-👉 https://ruchiyadav0070.github.io/Ruchiy/
+👉 https://github.com/Abhishek-Aadvik/team-task-manager
 
  📈 Future Enhancements
 
@@ -96,4 +96,5 @@ This project is open-source and available under the MIT License.
 
  👨‍💻 Author
 
-Ruchi yadav
+Abhishek Kumar
+
